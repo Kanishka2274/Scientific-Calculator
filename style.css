@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.calculator {
+    background: #2d3748;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 95%;
+}
+
+.mode-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.mode-btn {
+    padding: 8px 20px;
+    font-size: 14px;
+    border: 2px solid #4a5568;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #1a202c;
+    color: #a0aec0;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.mode-btn.active {
+    background: #4299e1;
+    border-color: #4299e1;
+    color: #fff;
+}
+
+.display {
+    background: #1a202c;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.expression {
+    color: #a0aec0;
+    font-size: 18px;
+    margin-bottom: 5px;
+    min-height: 22px;
+    word-break: break-all;
+}
+
+.result {
+    color: #fff;
+    font-size: 36px;
+    font-weight: bold;
+    word-break: break-all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 600;
+    color: #fff;
+    min-height: 60px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.number, .decimal {
+    background: #4a5568;
+}
+
+.operator {
+    background: #ed8936;
+}
+
+.function {
+    background: #48bb78;
+}
+
+.clear {
+    background: #f56565;
+}
+
+.equals {
+    background: #4299e1;
+    grid-column: span 2;
+}
+
+.wide {
+    grid-column: span 2;
+}
